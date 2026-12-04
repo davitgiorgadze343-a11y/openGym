@@ -10,5 +10,8 @@
 // time, so the demo-only UI folds away and the seed generator — imported dynamically — never
 // lands in a self-hosted bundle.
 export const DEMO = import.meta.env.VITE_DEMO === '1'
+// Personal build (VITE_PERSONAL=1): a static host such as Vercel with no API, like the demo, but
+// starting empty — your own log, kept in this browser. Export backups now and then.
+export const PERSONAL = import.meta.env.VITE_PERSONAL === '1'
 export const DEMO_SEEDED = 'gym_demo_seeded_v1'
 export const REPO = 'https://gitlab.com/DuarteSantos8/opengym'
